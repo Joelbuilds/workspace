@@ -1,0 +1,396 @@
+{
+  "routines": [
+    {
+      "id": "routine-1",
+      "title": "Morning Sunlight & Hydration",
+      "timeSlot": "morning",
+      "targetTime": "07:00",
+      "durationMinutes": 15,
+      "category": "Health",
+      "iconName": "Sun",
+      "completedDates": [
+        "2026-08-26",
+        "2026-08-27"
+      ],
+      "daysOfWeek": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": "500ml water with pinch of sea salt, 10 min outdoor sunlight"
+    },
+    {
+      "id": "routine-2",
+      "title": "Daily Top 3 Priorities Review",
+      "timeSlot": "morning",
+      "targetTime": "08:30",
+      "durationMinutes": 10,
+      "category": "Planning",
+      "iconName": "CheckCircle2",
+      "completedDates": [
+        "2026-08-26",
+        "2026-08-27"
+      ],
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": "Review calendar, align on the 3 needle-moving tasks before email"
+    },
+    {
+      "id": "routine-3",
+      "title": "Deep Work Focus Block 1",
+      "timeSlot": "morning",
+      "targetTime": "09:00",
+      "durationMinutes": 90,
+      "category": "Focus",
+      "iconName": "Zap",
+      "completedDates": [
+        "2026-08-26"
+      ],
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": "Zero notification zone. Work on highest value project milestone."
+    },
+    {
+      "id": "routine-4",
+      "title": "Midday Walk & Screen Break",
+      "timeSlot": "afternoon",
+      "targetTime": "13:00",
+      "durationMinutes": 20,
+      "category": "Health",
+      "iconName": "Footprints",
+      "completedDates": [
+        "2026-08-26"
+      ],
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": "Disconnect, light stretching or outdoor walk without phone"
+    },
+    {
+      "id": "routine-5",
+      "title": "Inbox & Admin Sweep",
+      "timeSlot": "afternoon",
+      "targetTime": "16:00",
+      "durationMinutes": 30,
+      "category": "Work",
+      "iconName": "Mail",
+      "completedDates": [
+        "2026-08-26"
+      ],
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": "Clear pending replies, update Jira/Trello tickets, organize downloads"
+    },
+    {
+      "id": "routine-6",
+      "title": "Evening Shutdown & Tomorrow Prep",
+      "timeSlot": "evening",
+      "targetTime": "18:00",
+      "durationMinutes": 15,
+      "category": "Review",
+      "iconName": "Moon",
+      "completedDates": [
+        "2026-08-26"
+      ],
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": "Close all work tabs, jot down tomorrow starting agenda, disconnect"
+    },
+    {
+      "id": "routine-7",
+      "title": "Reading & Wind-Down",
+      "timeSlot": "night",
+      "targetTime": "22:00",
+      "durationMinutes": 30,
+      "category": "Personal",
+      "iconName": "BookOpen",
+      "completedDates": [
+        "2026-08-26"
+      ],
+      "daysOfWeek": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": "Read non-fiction / fiction book, dim warm lighting"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1787807024948",
+      "title": "sih",
+      "priority": "medium",
+      "status": "done",
+      "dueDate": "2026-08-27",
+      "tag": "General",
+      "estimatedMinutes": 30,
+      "subtasks": [],
+      "createdAt": "2026-08-27",
+      "completedAt": "2026-08-27"
+    },
+    {
+      "id": "task-1",
+      "title": "Prepare Quarterly Project Roadmap & Milestones",
+      "description": "Draft the Q3/Q4 engineering deliverables, dependencies, and resource allocations.",
+      "status": "in_progress",
+      "priority": "urgent",
+      "dueDate": "2026-08-27",
+      "dueTime": "15:00",
+      "tag": "Strategy",
+      "estimatedMinutes": 60,
+      "createdAt": "2026-08-26",
+      "subtasks": [
+        {
+          "id": "sub-1",
+          "title": "Audit current velocity & delayed items",
+          "completed": true
+        },
+        {
+          "id": "sub-2",
+          "title": "Draft core epic timelines in slide deck",
+          "completed": true
+        },
+        {
+          "id": "sub-3",
+          "title": "Review with product lead for sign-off",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "task-2",
+      "title": "Finalize Design System Components audit",
+      "description": "Verify accessibility contrast ratios and responsive states for buttons, modals, and tables.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-08-27",
+      "dueTime": "17:30",
+      "tag": "Design",
+      "estimatedMinutes": 45,
+      "createdAt": "2026-08-26",
+      "subtasks": [
+        {
+          "id": "sub-4",
+          "title": "Check mobile tap targets (min 44px)",
+          "completed": false
+        },
+        {
+          "id": "sub-5",
+          "title": "Verify dark mode token contrast",
+          "completed": false
+        }
+      ],
+      "completedAt": "2026-08-27"
+    },
+    {
+      "id": "task-3",
+      "title": "Review team pull requests & architecture RFC",
+      "description": "Provide code review comments on the caching layer and database indexing changes.",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-08-28",
+      "dueTime": "11:00",
+      "tag": "Engineering",
+      "estimatedMinutes": 30,
+      "createdAt": "2026-08-27",
+      "subtasks": [
+        {
+          "id": "sub-6",
+          "title": "Check PR #142 query performance",
+          "completed": false
+        },
+        {
+          "id": "sub-7",
+          "title": "Leave feedback on data migration script",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "task-4",
+      "title": "Schedule quarterly dental checkup",
+      "description": "Call Dr. Miller office or confirm via clinic portal.",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-08-29",
+      "tag": "Personal",
+      "estimatedMinutes": 10,
+      "createdAt": "2026-08-27",
+      "subtasks": [],
+      "completedAt": "2026-08-27"
+    },
+    {
+      "id": "task-5",
+      "title": "Weekly sync with department lead",
+      "description": "Cover sprint progress, blocker removals, and budget updates.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-08-27",
+      "dueTime": "10:00",
+      "tag": "Meeting",
+      "estimatedMinutes": 30,
+      "createdAt": "2026-08-26",
+      "completedAt": "2026-08-27",
+      "subtasks": [
+        {
+          "id": "sub-8",
+          "title": "Prepare talking points bullet list",
+          "completed": true
+        },
+        {
+          "id": "sub-9",
+          "title": "Share action items summary in Slack",
+          "completed": true
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "title": "Team Morning Standup & Alignment",
+      "description": "Brief round of daily progress, blockers, and dependencies.",
+      "startDate": "2026-08-27",
+      "startTime": "09:30",
+      "endDate": "2026-08-27",
+      "endTime": "10:00",
+      "allDay": false,
+      "color": "#3B82F6",
+      "category": "meeting",
+      "location": "Google Meet",
+      "link": "https://meet.google.com"
+    },
+    {
+      "id": "event-2",
+      "title": "Deep Work: Feature Core Architecture",
+      "description": "Focus window for writing clean module implementations without distraction.",
+      "startDate": "2026-08-27",
+      "startTime": "10:30",
+      "endDate": "2026-08-27",
+      "endTime": "12:30",
+      "allDay": false,
+      "color": "#8B5CF6",
+      "category": "work"
+    },
+    {
+      "id": "event-3",
+      "title": "Product Design Sync & Flow Review",
+      "description": "Walkthrough new user journey wireframes and interactive prototype.",
+      "startDate": "2026-08-27",
+      "startTime": "14:00",
+      "endDate": "2026-08-27",
+      "endTime": "15:00",
+      "allDay": false,
+      "color": "#10B981",
+      "category": "meeting",
+      "location": "Conference Room B / Video Call"
+    },
+    {
+      "id": "event-4",
+      "title": "Sprint Planning & Backlog Refinement",
+      "description": "Estimate user stories for next 2-week cycle.",
+      "startDate": "2026-08-28",
+      "startTime": "11:00",
+      "endDate": "2026-08-28",
+      "endTime": "12:00",
+      "allDay": false,
+      "color": "#F59E0B",
+      "category": "work"
+    },
+    {
+      "id": "event-5",
+      "title": "Gym / Strength Workout",
+      "description": "Legs and core routine, 45 min training session.",
+      "startDate": "2026-08-28",
+      "startTime": "18:00",
+      "endDate": "2026-08-28",
+      "endTime": "19:00",
+      "allDay": false,
+      "color": "#EC4899",
+      "category": "health"
+    },
+    {
+      "id": "event-6",
+      "title": "End of Month Milestone Review",
+      "description": "Review key metrics, sprint burn-down, and feedback retrospective.",
+      "startDate": "2026-08-31",
+      "startTime": "15:30",
+      "endDate": "2026-08-31",
+      "endTime": "17:00",
+      "allDay": false,
+      "color": "#6366F1",
+      "category": "deadline"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "title": "Weekly Focus Motto",
+      "content": "“Focus on finishing the top needle-mover before opening tabs.” Keep sessions tightly scoped with 25-minute Pomodoros.",
+      "createdAt": "2026-08-26",
+      "updatedAt": "2026-08-27",
+      "color": "#FEF3C7",
+      "pinned": true
+    },
+    {
+      "id": "note-2",
+      "title": "Ideas for next project sprint",
+      "content": "- Add automated weekly progress report summary\n- Implement keyboard shortcuts (Cmd+K for quick capture, Cmd+D for done)\n- Color-code project tags by department",
+      "createdAt": "2026-08-27",
+      "updatedAt": "2026-08-27",
+      "color": "#E0F2FE",
+      "pinned": false
+    }
+  ],
+  "focusSessions": [
+    {
+      "id": "session-1",
+      "taskTitle": "Feature Core Architecture",
+      "durationMinutes": 25,
+      "completedAt": "2026-08-27",
+      "mode": "pomodoro"
+    }
+  ],
+  "settings": {
+    "userName": "Workspace",
+    "soundEnabled": true,
+    "workStartHour": 8,
+    "workEndHour": 19,
+    "weekStartsOnMonday": true,
+    "pomodoroDuration": 25,
+    "shortBreakDuration": 5,
+    "longBreakDuration": 15
+  }
+}
